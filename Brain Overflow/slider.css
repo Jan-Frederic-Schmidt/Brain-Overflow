@@ -1,0 +1,21 @@
+@keyframes infiniteScroll {
+  0% { transform: translate3d(0, 0, 0); } 
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+.slides {
+  animation: infiniteScroll 30s linear infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+  display: flex;
+  gap: 67px;
+  padding: 0 20px;
+}
+
+.slider:hover .slides {
+  animation-play-state: paused;
+}
+
+.slider {
+  overflow: hidden;
+}
